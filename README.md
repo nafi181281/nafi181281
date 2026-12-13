@@ -37,9 +37,6 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ADoAAFfIlqcBxmPk7FDZrr7pts2VFzo-sRfETA4" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"/>
-  </a>
   <a href="https://github.com/nafi181281" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
   </a>
